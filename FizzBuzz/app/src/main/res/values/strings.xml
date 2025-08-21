@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FizzBuzz</string>
+    <string name="fizzbuzz">FizzBuzz</string>
+    <string name="buzz">Buzz</string>
+    <string name="fizz">Fizz</string>
+    <string name="fizz2">Fizz</string>
+    <string name="fizzBuzz">fizzBuzz</string>
+    <string name="sugar_couch">Sugar Couch!</string>
+</resources>
